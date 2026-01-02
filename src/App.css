@@ -1,0 +1,39 @@
+.navbar,.navbar-ul{
+    
+    display: flex;
+    justify-content: space-evenly;
+}
+.navbar-ul>li{
+    list-style-type: none;
+    padding: 1rem 2rem;
+    font-size: larger;
+}
+.img, .cart-name, .prices{
+    width: 200px;
+}
+.prices{
+    display: flex;
+    justify-content: space-between;
+}
+button{
+    background-color: whitesmoke;
+    color: blue;
+    border: non2px solid blue;
+    padding: 3px 5px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+button:hover{
+    background-color:blue;
+    color: whitesmoke;
+    border: non2px solid blue;
+    padding: 3px 5px;
+    border-radius: 15px;
+    
+}
+.cart-name{
+    margin-right: 10rem;
+}
+.cart-com{
+    display: flex;
+}
